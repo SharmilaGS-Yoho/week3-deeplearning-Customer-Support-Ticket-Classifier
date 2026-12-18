@@ -1,0 +1,11 @@
+text,actual,predicted,confidence,reason
+my account verification is failing kindly resolve this issue,Low,High,0.3486,"The ticket wording may be similar to examples from another class, or may lack sufficient context to distinguish the correct label."
+application crashes when i open it i need support,Low,High,0.3525,"The ticket wording may be similar to examples from another class, or may lack sufficient context to distinguish the correct label."
+unable to access my account settings please check this problem,Low,Medium,0.3551,"The ticket wording may be similar to examples from another class, or may lack sufficient context to distinguish the correct label."
+my account verification is failing please help me,High,Medium,0.3563,"The ticket wording may be similar to examples from another class, or may lack sufficient context to distinguish the correct label."
+my order has not been delivered please check this problem,High,Medium,0.3563,"The ticket wording may be similar to examples from another class, or may lack sufficient context to distinguish the correct label."
+i cannot renew my subscription please check this problem,Medium,High,0.3578,"The ticket wording may be similar to examples from another class, or may lack sufficient context to distinguish the correct label."
+my account has been locked kindly resolve this issue,Low,High,0.3613,"The ticket wording may be similar to examples from another class, or may lack sufficient context to distinguish the correct label."
+my subscription expired unexpectedly please check this problem,Low,Medium,0.3709,"The ticket wording may be similar to examples from another class, or may lack sufficient context to distinguish the correct label."
+my account access is blocked kindly resolve this issue,High,Medium,0.3713,"The ticket wording may be similar to examples from another class, or may lack sufficient context to distinguish the correct label."
+i am facing a technical error kindly resolve this issue,High,Medium,0.3719,"The ticket wording may be similar to examples from another class, or may lack sufficient context to distinguish the correct label."

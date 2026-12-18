@@ -1,0 +1,11 @@
+text,actual_category,predicted_category,actual_priority,predicted_priority,category_confidence,priority_confidence,confidence
+please help me with my subscription please help me,Subscription,Subscription,Medium,Low,0.835,0.4849,0.4849
+my invoice contains an incorrect amount kindly resolve this issue,Billing,Billing,Low,High,0.9014,0.493,0.493
+i cannot log in to my account please help me,Account,Account,Medium,High,0.9459,0.5871,0.5871
+the delivery status is not updating kindly resolve this issue,Delivery,Delivery,Medium,High,0.917,0.5924,0.5924
+the delivery is delayed i need support,Delivery,Delivery,High,Medium,0.9011,0.603,0.603
+i want to activate a new subscription please check this problem,Subscription,Subscription,High,Medium,0.9422,0.6284,0.6284
+please reschedule my delivery i need support,Delivery,Delivery,Low,Medium,0.8849,0.6644,0.6644
+the website is loading very slowly kindly resolve this issue,Technical,Technical,Medium,High,0.9299,0.6669,0.6669
+unable to access my account settings i need assistance,Account,Account,High,Low,0.9085,0.6845,0.6845
+the mobile application is not working kindly resolve this issue,Technical,Technical,High,Medium,0.8641,0.6987,0.6987

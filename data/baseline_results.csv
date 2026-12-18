@@ -1,0 +1,5 @@
+Model,Accuracy,Macro F1,Training Time,Inference Time Per Ticket,Best Parameters
+TF-IDF + Logistic Regression (Category),1.0,1.0,6.21,3e-05,"{'classifier__C': 10, 'tfidf__ngram_range': (1, 1)}"
+TF-IDF + Logistic Regression (Priority),0.7381,0.7211,0.64,4.8e-05,"{'classifier__C': 0.1, 'tfidf__ngram_range': (1, 1)}"
+Character TF-IDF + Logistic Regression (Category),1.0,1.0,,,{'classifier__C': 10}
+Character TF-IDF + Logistic Regression (Priority),0.7143,0.6985,,,{'classifier__C': 0.1}
