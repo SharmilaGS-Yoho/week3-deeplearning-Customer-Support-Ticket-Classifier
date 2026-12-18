@@ -11,15 +11,19 @@ import pytest
 from fastapi.testclient import TestClient
 from api import app
 
+
 @pytest.fixture
 def client():
     with TestClient(app) as test_client:
         yield test_client
 
+
 def test_health(client):
     response = client.get("/health")
+
     assert response.status_code == 200
     assert response.json()["status"] == "healthy"
+
 
 def test_valid_prediction(client):
     response = client.post(
@@ -33,7 +37,12 @@ def test_valid_prediction(client):
 
     assert "category" in data
     assert "priority" in data
-    assert "confidence" in data
+    assert "category_confidence" in data
+    assert "priority_confidence" in data
+
+    assert 0 <= data["category_confidence"] <= 1
+    assert 0 <= data["priority_confidence"] <= 1
+
 
 def test_empty_text(client):
     response = client.post(
@@ -43,6 +52,7 @@ def test_empty_text(client):
 
     assert response.status_code == 422
 
+
 def test_missing_text(client):
     response = client.post(
         "/predict",
@@ -50,6 +60,7 @@ def test_missing_text(client):
     )
 
     assert response.status_code == 422
+
 
 def test_batch_prediction(client):
     response = client.post(
