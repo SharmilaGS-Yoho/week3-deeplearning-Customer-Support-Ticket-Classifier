@@ -1,0 +1,5 @@
+"Task","Model","Accuracy","Macro F1","Training Time (seconds)","Inference Time (seconds/ticket)"
+"category","TF-IDF + Logistic Regression","1.0","1.0","6.21","0.0007020261904731992"
+"category","DistilBERT","0.9761904761904762","0.9740890688259108","533.480636399996","0.16420818000042345"
+"priority","TF-IDF + Logistic Regression","0.7857142857142857","0.7880849309420738","0.64","3.3099999979770344e-05"
+"priority","DistilBERT","0.7976190476190477","0.7996658312447785","556.147632200009","0.23729776999971364"
